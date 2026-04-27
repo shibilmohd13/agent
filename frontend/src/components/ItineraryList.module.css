@@ -1,0 +1,85 @@
+.card { padding: 0 0 24px; overflow: hidden; }
+
+.timeline { padding: 16px 28px; display: flex; flex-direction: column; gap: 20px; }
+
+.dayBlock {
+  display: grid;
+  grid-template-columns: 56px 1fr;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.dayBadge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 14px;
+}
+
+.dayNum {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--accent-grad);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #fff;
+  box-shadow: 0 4px 16px rgba(108,99,255,0.4);
+  margin-bottom: 4px;
+}
+
+.dayLabel {
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+}
+
+.slots { display: flex; flex-direction: column; gap: 10px; }
+
+.slot {
+  padding: 14px 16px;
+  border-radius: var(--radius-sm);
+  border-left: 3px solid transparent;
+}
+
+.morning  { background: rgba(255,200,50,0.06);  border-left-color: #ffcc33; }
+.afternoon{ background: rgba(0,212,170,0.06);   border-left-color: var(--accent-2); }
+.evening  { background: rgba(108,99,255,0.06);  border-left-color: var(--accent-1); }
+
+.slotTime {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 4px;
+}
+
+.slotLabel {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.slotActivity {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.slotNote {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+.empty {
+  text-align: center;
+  color: var(--text-muted);
+  padding: 40px;
+}
